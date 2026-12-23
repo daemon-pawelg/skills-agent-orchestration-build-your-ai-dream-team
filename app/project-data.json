@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "name": "Octocat Onboarding Portal",
+      "owner": "@mona",
+      "status": "on-track",
+      "recentActivity": "Merged the welcome checklist pull request and shipped it to staging.",
+      "priority": "high",
+      "summary": "A friendly first-day guide that walks new contributors through their first pull request."
+    },
+    {
+      "name": "Hubot Release Notes Bot",
+      "owner": "@hubot",
+      "status": "at-risk",
+      "recentActivity": "Changelog parsing fails on multi-line commit messages; a fix is in review.",
+      "priority": "medium",
+      "summary": "Drafts weekly release notes from merged pull requests so maintainers can skip the copy-paste."
+    },
+    {
+      "name": "Inspectocat Accessibility Audit",
+      "owner": "@inspectocat",
+      "status": "blocked",
+      "recentActivity": "Waiting on design tokens from the brand team before contrast fixes can land.",
+      "priority": "high",
+      "summary": "Reviews every page in the docs site against WCAG AA and files issues for each gap."
+    },
+    {
+      "name": "Spacetocat Docs Search",
+      "owner": "@spacetocat",
+      "status": "completed",
+      "recentActivity": "Launched instant search across all guides and closed the tracking issue.",
+      "priority": "low",
+      "summary": "Fast, typo-tolerant search for the contributor handbook."
+    },
+    {
+      "name": "Mergetocat Continuous-Integration-Pipeline-Modernization-and-Flaky-Test-Quarantine-Initiative",
+      "owner": "@mergetocat-and-the-octoverse-build-infrastructure-guild",
+      "status": "on-track",
+      "recentActivity": "Migrated the remaining seventeen legacy workflow files to reusable workflows, quarantined forty-two flaky end-to-end tests behind a nightly retry job, cut median pipeline time from 23 minutes to 9 minutes, and published a step-by-step migration guide at https://example.com/octoverse/ci-modernization/migration-guide-for-every-repository-in-the-organization so other teams can follow along.",
+      "priority": "medium"
+    },
+    {
+      "name": "Stormtocat Issue Triage Rotation",
+      "owner": "@stormtocat",
+      "status": "at-risk",
+      "recentActivity": "Two volunteers rotated off this week, leaving the queue at 58 open issues.",
+      "priority": "low",
+      "summary": "A weekly volunteer rotation that labels and routes incoming issues within 48 hours."
+    }
+  ]
+}
